@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dammu Durga Prasad — Python &amp; Flask Developer</title>
+  <meta name="description" content="Portfolio of Dammu Durga Prasad, Python &amp; Flask Developer and AI &amp; Data Science student.">
+
+  <!-- Google Fonts: Sora (display), Inter (body), JetBrains Mono (code/utility) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= CUSTOM CURSOR GLOW (decorative, desktop only via CSS) ================= -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ================= SCROLL PROGRESS BAR ================= -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>DDP<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#strengths" class="nav-link">Strengths</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="#contact" class="nav-cta">Hire Me</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="hero-container">
+        <!-- Hero Text -->
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow"><span class="dot-blink"></span> Available for Internships &amp; Junior Roles</p>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Dammu Durga<br>Prasad</span>
+          </h1>
+
+          <div class="hero-role">
+            <span class="prompt-symbol">&gt;&gt;&gt;</span>
+            <span id="typedRole" class="typed-role"></span><span class="typed-cursor">|</span>
+          </div>
+
+          <p class="hero-desc">
+            AI &amp; Data Science student building practical, full-stack Python
+            applications — from symptom-based recommendation engines to
+            interactive quiz platforms. I turn logic into working software.
+          </p>
+
+          <div class="hero-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Kakinada District, Andhra Pradesh, India</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-diagram-project"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-regular fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/Prasad123-create" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/dammu-durga-prasad-25b3203a4" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:dammudurgaprasad625@gmail.com" aria-label="Send email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:+918106858392" aria-label="Call phone number">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero-visual reveal">
+          <div class="profile-ring-wrap">
+            <div class="profile-ring"></div>
+            <div class="profile-photo">
+              <!-- Replace "profile.jpg" with your own image file of the same name to update the photo -->
+              <img src="profile.jpg" alt="Photo of Dammu Durga Prasad" id="profileImg"
+                   onerror="this.style.display='none'; document.getElementById('profileFallback').style.display='flex';">
+              <div class="profile-fallback" id="profileFallback">DDP</div>
+            </div>
+
+            <div class="float-badge badge-python" aria-hidden="true"><i class="fa-brands fa-python"></i></div>
+            <div class="float-badge badge-flask" aria-hidden="true"><i class="fa-solid fa-flask"></i></div>
+            <div class="float-badge badge-code" aria-hidden="true"><i class="fa-solid fa-code"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT ME SECTION ================= -->
+    <section class="section about" id="about">
+      <div class="container">
+        <p class="section-tag reveal">// 01 — About</p>
+        <h2 class="section-title reveal">Get to know me</h2>
+
+        <div class="about-grid">
+          <div class="about-card glass reveal">
+            <h3>Career Objective</h3>
+            <p>
+              To enhance my technical skills and gain practical experience in
+              software development and artificial intelligence while
+              continuously learning and contributing to innovative projects.
+            </p>
+
+            <ul class="about-info-list">
+              <li>
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>AI &amp; Data Science Student, 3rd Year</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-code-branch"></i>
+                <span>Python &amp; Flask Developer</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Bendapudi, Annavaram, Thondangi Mandal, Kakinada District, Andhra Pradesh</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-language"></i>
+                <span>Telugu &amp; English</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="about-stats reveal">
+            <div class="stat-card glass">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-number" data-count="8">0</span>
+              <span class="stat-label">Core Technologies</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Years in CSE (AI &amp; DS)</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-number" data-count="100">0</span>
+              <span class="stat-label">% Self-Motivated</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <p class="section-tag reveal">// 02 — Toolbox</p>
+        <h2 class="section-title reveal">Technical Skills</h2>
+        <p class="section-sub reveal">The languages, frameworks, and tools I use to build software.</p>
+
+        <div class="skills-grid">
+          <div class="skill-card glass reveal">
+            <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+            <h3>Python</h3>
+            <div class="skill-bar"><span data-width="90"></span></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon"><i class="fa-solid fa-flask"></i></div>
+            <h3>Flask</h3>
+            <div class="skill-bar"><span data-width="85"></span></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+            <h3>HTML5</h3>
+            <div class="skill-bar"><span data-width="90"></span></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+            <h3>CSS3</h3>
+            <div class="skill-bar"><span data-width="85"></span></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+            <h3>JavaScript</h3>
+            <div class="skill-bar"><span data-width="75"></span></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+            <h3>SQLite</h3>
+            <div class="skill-bar"><span data-width="80"></span></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+            <h3>Git &amp; GitHub</h3>
+            <div class="skill-bar"><span data-width="80"></span></div>
+          </div>
+          <div class="skill-card glass reveal">
+            <div class="skill-icon"><i class="fa-solid fa-globe"></i></div>
+            <h3>Web Development</h3>
+            <div class="skill-bar"><span data-width="85"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION TIMELINE ================= -->
+    <section class="section education" id="education">
+      <div class="container">
+        <p class="section-tag reveal">// 03 — Journey</p>
+        <h2 class="section-title reveal">Education Timeline</h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2025 – 2028 · Currently Pursuing (3rd Year)</span>
+              <h3>B.Tech (Lateral Entry) — CSE (AI &amp; Data Science)</h3>
+              <p>Kakinada Institute of Engineering and Technology</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2022 – 2025</span>
+              <h3>Diploma in Engineering</h3>
+              <p>Kakinada Institute of Engineering and Technology</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-year">2021 – 2022</span>
+              <h3>SSC</h3>
+              <p>St. Peter's Aided High School, Gnanapuram, Visakhapatnam</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SHOWCASE ================= -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <p class="section-tag reveal">// 04 — Work</p>
+        <h2 class="section-title reveal">Projects Showcase</h2>
+        <p class="section-sub reveal">Real applications built end-to-end with Python &amp; Flask.</p>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass reveal">
+            <div class="project-card-top">
+              <i class="fa-solid fa-kit-medical project-icon"></i>
+              <div class="project-links">
+                <a href="https://github.com/Prasad123-create/smart-medicine-recommendation-system"
+                   target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="View source on GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <h3>Smart Medicine Recommendation System</h3>
+            <p>
+              A web application that recommends medicines based on symptoms
+              entered by the user, built with Flask for the backend logic
+              and SQLite for persistent storage.
+            </p>
+
+            <div class="badges">
+              <span class="badge">Python</span>
+              <span class="badge">Flask</span>
+              <span class="badge">SQLite</span>
+              <span class="badge">HTML</span>
+              <span class="badge">CSS</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/Prasad123-create/smart-medicine-recommendation-system"
+                 target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">
+                <i class="fa-brands fa-github"></i> View Code
+              </a>
+              <button class="btn btn-small btn-disabled" disabled>
+                <i class="fa-solid fa-lock"></i> Live Demo (Coming Soon)
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass reveal">
+            <div class="project-card-top">
+              <i class="fa-solid fa-list-check project-icon"></i>
+              <div class="project-links">
+                <a href="https://github.com/Prasad123-create/OnlineQuizsystem"
+                   target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="View source on GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <h3>Online Quiz System</h3>
+            <p>
+              An interactive quiz application supporting multiple-choice
+              questions with automatic score calculation, built using Flask
+              and vanilla JavaScript for a responsive front end.
+            </p>
+
+            <div class="badges">
+              <span class="badge">Python</span>
+              <span class="badge">Flask</span>
+              <span class="badge">HTML</span>
+              <span class="badge">CSS</span>
+              <span class="badge">JavaScript</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="https://github.com/Prasad123-create/OnlineQuizsystem"
+                 target="_blank" rel="noopener noreferrer" class="btn btn-small btn-outline">
+                <i class="fa-brands fa-github"></i> View Code
+              </a>
+              <button class="btn btn-small btn-disabled" disabled>
+                <i class="fa-solid fa-lock"></i> Live Demo (Coming Soon)
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STRENGTHS SECTION ================= -->
+    <section class="section strengths" id="strengths">
+      <div class="container">
+        <p class="section-tag reveal">// 05 — Traits</p>
+        <h2 class="section-title reveal">Strengths</h2>
+
+        <div class="strengths-grid">
+          <div class="strength-card glass reveal">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Quick Learner</h3>
+          </div>
+          <div class="strength-card glass reveal">
+            <i class="fa-solid fa-puzzle-piece"></i>
+            <h3>Problem Solving</h3>
+          </div>
+          <div class="strength-card glass reveal">
+            <i class="fa-solid fa-people-group"></i>
+            <h3>Team Collaboration</h3>
+          </div>
+          <div class="strength-card glass reveal">
+            <i class="fa-solid fa-arrows-rotate"></i>
+            <h3>Adaptability</h3>
+          </div>
+          <div class="strength-card glass reveal">
+            <i class="fa-solid fa-fire"></i>
+            <h3>Self-Motivated</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <p class="section-tag reveal">// 06 — Contact</p>
+        <h2 class="section-title reveal">Let's build something together</h2>
+        <p class="section-sub reveal">
+          Open to internships, junior developer roles, and collaborative projects.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a href="mailto:dammudurgaprasad625@gmail.com" class="contact-item glass">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">dammudurgaprasad625@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="tel:+918106858392" class="contact-item glass">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 8106858392</span>
+              </div>
+            </a>
+
+            <div class="contact-item glass">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Bendapudi, Annavaram, Thondangi Mandal, Kakinada District, Andhra Pradesh, India</span>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://github.com/Prasad123-create" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/dammu-durga-prasad-25b3203a4" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass reveal" id="contactForm">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-regular fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>DDP<span class="logo-bracket">/&gt;</span>
+      </a>
+      <p>&copy; <span id="year"></span> Dammu Durga Prasad. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/Prasad123-create" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/dammu-durga-prasad-25b3203a4" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:dammudurgaprasad625@gmail.com" aria-label="Send email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BACK TO TOP ================= -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
